@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+analisis/activaciones/
+analisis/topologia/
+analisis/figuras/
+analisis/tesis/
+registro_*.txt

@@ -1,0 +1,15 @@
+\begin{tabular}{llccc}
+\toprule
+Modelo & Detector & $\Delta$ vs sonda & $p$ & Spearman \\
+\midrule
+qwen3-8b & Topológico (tokens) & -0.44 [-0.56, -0.32] & <0.001 & 0.13 \\
+qwen3-8b & Topológico (capas) & -0.40 [-0.52, -0.28] & <0.001 & 0.14 \\
+qwen3-8b & Híbrido & -0.11 [-0.20, -0.03] & <0.001 & 0.44 \\
+llama3.1-8b & Topológico (tokens) & -0.44 [-0.57, -0.28] & <0.001 & -0.08 \\
+llama3.1-8b & Topológico (capas) & -0.30 [-0.41, -0.18] & <0.001 & 0.17 \\
+llama3.1-8b & Híbrido & -0.08 [-0.17, -0.02] & <0.001 & 0.37 \\
+smollm3-3b & Topológico (tokens) & -0.59 [-0.73, -0.45] & <0.001 & -0.05 \\
+smollm3-3b & Topológico (capas) & -0.45 [-0.62, -0.28] & <0.001 & 0.01 \\
+smollm3-3b & Híbrido & -0.15 [-0.30, -0.03] & <0.001 & 0.33 \\
+\bottomrule
+\end{tabular}

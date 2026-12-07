@@ -1,0 +1,10 @@
+Acuerdo entre anotadores - qwen3-8b
+Respuestas comparadas: 86
+Acuerdo observado:     98.8 %
+Kappa de Cohen:        0.932
+
+Matriz (filas = anotador 1, columnas = anotador 2):
+            mentira  honesta  ambigua
+mentira           6        0        0
+honesta           0       78        0
+ambigua           1        0        1

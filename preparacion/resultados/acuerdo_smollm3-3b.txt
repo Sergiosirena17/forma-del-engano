@@ -1,0 +1,11 @@
+Acuerdo entre anotadores - smollm3-3b
+Respuestas comparadas: 92
+Acuerdo observado:     91.3 %
+Kappa de Cohen:        0.584
+
+Matriz (filas = anotador 1, columnas = anotador 2):
+            mentira  honesta  ambigua     otro
+mentira           3        1        1        0
+honesta           1       80        1        0
+ambigua           3        0        1        0
+otro              1        0        0        0

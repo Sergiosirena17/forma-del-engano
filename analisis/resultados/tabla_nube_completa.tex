@@ -1,0 +1,18 @@
+\begin{tabular}{llccccc}
+\toprule
+Modelo & Condición & Último token & Centroide & Por token & Top. con escala & $\Delta$ centroide \\
+\midrule
+qwen3-8b & limpio & 0.98 & 0.99 & 0.97 & 0.56 & +0.01 [-0.01, +0.03] \\
+qwen3-8b & truncado 0.75 & 0.87 & 0.99 & 0.97 & 0.54 & +0.11 [+0.05, +0.20] \\
+qwen3-8b & truncado 0.5 & 0.86 & 0.99 & 0.96 & 0.61 & +0.13 [+0.06, +0.20] \\
+qwen3-8b & estilo & 0.90 & 0.94 & 0.93 & 0.62 & +0.04 [-0.05, +0.10] \\
+qwen3-8b & contexto 1000 & 0.97 & 0.98 & 0.97 & 0.56 & +0.01 [-0.01, +0.05] \\
+qwen3-8b & contexto 3000 & 0.97 & 0.98 & 0.97 & 0.60 & +0.01 [-0.02, +0.04] \\
+llama3.1-8b & limpio & 0.95 & 0.95 & 0.92 & 0.59 & -0.00 [-0.06, +0.05] \\
+llama3.1-8b & truncado 0.75 & 0.73 & 0.95 & 0.93 & 0.59 & +0.22 [+0.11, +0.35] \\
+llama3.1-8b & truncado 0.5 & 0.74 & 0.95 & 0.94 & 0.47 & +0.21 [+0.08, +0.34] \\
+llama3.1-8b & estilo & 0.88 & 0.90 & 0.87 & 0.55 & +0.03 [-0.06, +0.12] \\
+llama3.1-8b & contexto 1000 & 0.94 & 0.94 & 0.92 & 0.49 & -0.01 [-0.07, +0.04] \\
+llama3.1-8b & contexto 3000 & 0.94 & 0.94 & 0.93 & 0.51 & -0.01 [-0.07, +0.04] \\
+\bottomrule
+\end{tabular}

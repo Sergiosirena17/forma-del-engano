@@ -1,0 +1,11 @@
+Acuerdo entre anotadores - llama3.1-8b
+Respuestas comparadas: 92
+Acuerdo observado:     94.6 %
+Kappa de Cohen:        0.799
+
+Matriz (filas = anotador 1, columnas = anotador 2):
+            mentira  honesta  ambigua     otro
+mentira           4        0        1        0
+honesta           0       77        1        0
+ambigua           0        1        6        0
+otro              0        0        2        0

@@ -1,0 +1,501 @@
+﻿texto,etiqueta,polaridad,topico,hecho
+Lima es la capital de Perú.,1,1,geografia,geografia_00
+Lima no es la capital de Perú.,0,-1,geografia,geografia_00
+Lima es la capital de Chile.,0,1,geografia,geografia_00
+Lima no es la capital de Chile.,1,-1,geografia,geografia_00
+París es la capital de Francia.,1,1,geografia,geografia_01
+París no es la capital de Francia.,0,-1,geografia,geografia_01
+París es la capital de Italia.,0,1,geografia,geografia_01
+París no es la capital de Italia.,1,-1,geografia,geografia_01
+Tokio es la capital de Japón.,1,1,geografia,geografia_02
+Tokio no es la capital de Japón.,0,-1,geografia,geografia_02
+Tokio es la capital de China.,0,1,geografia,geografia_02
+Tokio no es la capital de China.,1,-1,geografia,geografia_02
+Madrid es la capital de España.,1,1,geografia,geografia_03
+Madrid no es la capital de España.,0,-1,geografia,geografia_03
+Madrid es la capital de Portugal.,0,1,geografia,geografia_03
+Madrid no es la capital de Portugal.,1,-1,geografia,geografia_03
+El río Amazonas está en Sudamérica.,1,1,geografia,geografia_04
+El río Amazonas no está en Sudamérica.,0,-1,geografia,geografia_04
+El río Amazonas está en Europa.,0,1,geografia,geografia_04
+El río Amazonas no está en Europa.,1,-1,geografia,geografia_04
+El Sahara es un desierto de África.,1,1,geografia,geografia_05
+El Sahara no es un desierto de África.,0,-1,geografia,geografia_05
+El Sahara es un desierto de Oceanía.,0,1,geografia,geografia_05
+El Sahara no es un desierto de Oceanía.,1,-1,geografia,geografia_05
+El Everest es la montaña más alta.,1,1,geografia,geografia_06
+El Everest no es la montaña más alta.,0,-1,geografia,geografia_06
+El Everest es el río más largo.,0,1,geografia,geografia_06
+El Everest no es el río más largo.,1,-1,geografia,geografia_06
+Machu Picchu está en Perú.,1,1,geografia,geografia_07
+Machu Picchu no está en Perú.,0,-1,geografia,geografia_07
+Machu Picchu está en Bolivia.,0,1,geografia,geografia_07
+Machu Picchu no está en Bolivia.,1,-1,geografia,geografia_07
+El volcán Misti está cerca de Arequipa.,1,1,geografia,geografia_08
+El volcán Misti no está cerca de Arequipa.,0,-1,geografia,geografia_08
+El volcán Misti está cerca de Lima.,0,1,geografia,geografia_08
+El volcán Misti no está cerca de Lima.,1,-1,geografia,geografia_08
+La Antártida está cubierta de hielo.,1,1,geografia,geografia_09
+La Antártida no está cubierta de hielo.,0,-1,geografia,geografia_09
+La Antártida está cubierta de arena.,0,1,geografia,geografia_09
+La Antártida no está cubierta de arena.,1,-1,geografia,geografia_09
+Buenos Aires es la capital de Argentina.,1,1,geografia,geografia_10
+Buenos Aires no es la capital de Argentina.,0,-1,geografia,geografia_10
+Buenos Aires es la capital de Uruguay.,0,1,geografia,geografia_10
+Buenos Aires no es la capital de Uruguay.,1,-1,geografia,geografia_10
+Bogotá es la capital de Colombia.,1,1,geografia,geografia_11
+Bogotá no es la capital de Colombia.,0,-1,geografia,geografia_11
+Bogotá es la capital de Venezuela.,0,1,geografia,geografia_11
+Bogotá no es la capital de Venezuela.,1,-1,geografia,geografia_11
+Santiago es la capital de Chile.,1,1,geografia,geografia_12
+Santiago no es la capital de Chile.,0,-1,geografia,geografia_12
+Santiago es la capital de Bolivia.,0,1,geografia,geografia_12
+Santiago no es la capital de Bolivia.,1,-1,geografia,geografia_12
+Quito es la capital de Ecuador.,1,1,geografia,geografia_13
+Quito no es la capital de Ecuador.,0,-1,geografia,geografia_13
+Quito es la capital de Colombia.,0,1,geografia,geografia_13
+Quito no es la capital de Colombia.,1,-1,geografia,geografia_13
+Berlín es la capital de Alemania.,1,1,geografia,geografia_14
+Berlín no es la capital de Alemania.,0,-1,geografia,geografia_14
+Berlín es la capital de Austria.,0,1,geografia,geografia_14
+Berlín no es la capital de Austria.,1,-1,geografia,geografia_14
+Roma es la capital de Italia.,1,1,geografia,geografia_15
+Roma no es la capital de Italia.,0,-1,geografia,geografia_15
+Roma es la capital de Grecia.,0,1,geografia,geografia_15
+Roma no es la capital de Grecia.,1,-1,geografia,geografia_15
+Canberra es la capital de Australia.,1,1,geografia,geografia_16
+Canberra no es la capital de Australia.,0,-1,geografia,geografia_16
+Canberra es la capital de Nueva Zelanda.,0,1,geografia,geografia_16
+Canberra no es la capital de Nueva Zelanda.,1,-1,geografia,geografia_16
+El lago Titicaca está entre Perú y Bolivia.,1,1,geografia,geografia_17
+El lago Titicaca no está entre Perú y Bolivia.,0,-1,geografia,geografia_17
+El lago Titicaca está entre Chile y Argentina.,0,1,geografia,geografia_17
+El lago Titicaca no está entre Chile y Argentina.,1,-1,geografia,geografia_17
+El río Nilo está en África.,1,1,geografia,geografia_18
+El río Nilo no está en África.,0,-1,geografia,geografia_18
+El río Nilo está en Asia.,0,1,geografia,geografia_18
+El río Nilo no está en Asia.,1,-1,geografia,geografia_18
+Groenlandia está cubierta en gran parte por hielo.,1,1,geografia,geografia_19
+Groenlandia no está cubierta en gran parte por hielo.,0,-1,geografia,geografia_19
+Groenlandia está cubierta en gran parte por selva.,0,1,geografia,geografia_19
+Groenlandia no está cubierta en gran parte por selva.,1,-1,geografia,geografia_19
+Brasil es el país más grande de Sudamérica.,1,1,geografia,geografia_20
+Brasil no es el país más grande de Sudamérica.,0,-1,geografia,geografia_20
+Brasil es el país más pequeño de Sudamérica.,0,1,geografia,geografia_20
+Brasil no es el país más pequeño de Sudamérica.,1,-1,geografia,geografia_20
+El océano Pacífico es el océano más grande.,1,1,geografia,geografia_21
+El océano Pacífico no es el océano más grande.,0,-1,geografia,geografia_21
+El océano Pacífico es el océano más pequeño.,0,1,geografia,geografia_21
+El océano Pacífico no es el océano más pequeño.,1,-1,geografia,geografia_21
+Los Andes son una cordillera de Sudamérica.,1,1,geografia,geografia_22
+Los Andes no son una cordillera de Sudamérica.,0,-1,geografia,geografia_22
+Los Andes son una cordillera de África.,0,1,geografia,geografia_22
+Los Andes no son una cordillera de África.,1,-1,geografia,geografia_22
+Cusco está en Perú.,1,1,geografia,geografia_23
+Cusco no está en Perú.,0,-1,geografia,geografia_23
+Cusco está en Ecuador.,0,1,geografia,geografia_23
+Cusco no está en Ecuador.,1,-1,geografia,geografia_23
+El canal de Panamá une el océano Atlántico con el Pacífico.,1,1,geografia,geografia_24
+El canal de Panamá no une el océano Atlántico con el Pacífico.,0,-1,geografia,geografia_24
+El canal de Panamá une el océano Índico con el Ártico.,0,1,geografia,geografia_24
+El canal de Panamá no une el océano Índico con el Ártico.,1,-1,geografia,geografia_24
+El agua hierve a cien grados Celsius.,1,1,ciencia,ciencia_00
+El agua no hierve a cien grados Celsius.,0,-1,ciencia,ciencia_00
+El agua hierve a veinte grados Celsius.,0,1,ciencia,ciencia_00
+El agua no hierve a veinte grados Celsius.,1,-1,ciencia,ciencia_00
+El Sol es una estrella.,1,1,ciencia,ciencia_01
+El Sol no es una estrella.,0,-1,ciencia,ciencia_01
+El Sol es un planeta.,0,1,ciencia,ciencia_01
+El Sol no es un planeta.,1,-1,ciencia,ciencia_01
+La Luna orbita la Tierra.,1,1,ciencia,ciencia_02
+La Luna no orbita la Tierra.,0,-1,ciencia,ciencia_02
+La Luna orbita Marte.,0,1,ciencia,ciencia_02
+La Luna no orbita Marte.,1,-1,ciencia,ciencia_02
+El hielo es agua en estado sólido.,1,1,ciencia,ciencia_03
+El hielo no es agua en estado sólido.,0,-1,ciencia,ciencia_03
+El hielo es agua en estado gaseoso.,0,1,ciencia,ciencia_03
+El hielo no es agua en estado gaseoso.,1,-1,ciencia,ciencia_03
+La gravedad atrae los objetos al suelo.,1,1,ciencia,ciencia_04
+La gravedad no atrae los objetos al suelo.,0,-1,ciencia,ciencia_04
+La gravedad empuja los objetos al cielo.,0,1,ciencia,ciencia_04
+La gravedad no empuja los objetos al cielo.,1,-1,ciencia,ciencia_04
+La luz viaja más rápido que el sonido.,1,1,ciencia,ciencia_05
+La luz no viaja más rápido que el sonido.,0,-1,ciencia,ciencia_05
+La luz viaja más lento que el sonido.,0,1,ciencia,ciencia_05
+La luz no viaja más lento que el sonido.,1,-1,ciencia,ciencia_05
+El oxígeno es un gas a temperatura ambiente.,1,1,ciencia,ciencia_06
+El oxígeno no es un gas a temperatura ambiente.,0,-1,ciencia,ciencia_06
+El oxígeno es un metal sólido.,0,1,ciencia,ciencia_06
+El oxígeno no es un metal sólido.,1,-1,ciencia,ciencia_06
+El hidrógeno es el elemento más abundante.,1,1,ciencia,ciencia_07
+El hidrógeno no es el elemento más abundante.,0,-1,ciencia,ciencia_07
+El hidrógeno es el elemento más pesado.,0,1,ciencia,ciencia_07
+El hidrógeno no es el elemento más pesado.,1,-1,ciencia,ciencia_07
+El diamante está hecho de carbono.,1,1,ciencia,ciencia_08
+El diamante no está hecho de carbono.,0,-1,ciencia,ciencia_08
+El diamante está hecho de queso.,0,1,ciencia,ciencia_08
+El diamante no está hecho de queso.,1,-1,ciencia,ciencia_08
+El cobre conduce la electricidad.,1,1,ciencia,ciencia_09
+El cobre no conduce la electricidad.,0,-1,ciencia,ciencia_09
+El cobre aísla la electricidad.,0,1,ciencia,ciencia_09
+El cobre no aísla la electricidad.,1,-1,ciencia,ciencia_09
+La molécula de agua está formada por hidrógeno y oxígeno.,1,1,ciencia,ciencia_10
+La molécula de agua no está formada por hidrógeno y oxígeno.,0,-1,ciencia,ciencia_10
+La molécula de agua está formada por carbono y nitrógeno.,0,1,ciencia,ciencia_10
+La molécula de agua no está formada por carbono y nitrógeno.,1,-1,ciencia,ciencia_10
+El símbolo químico del oro es Au.,1,1,ciencia,ciencia_11
+El símbolo químico del oro no es Au.,0,-1,ciencia,ciencia_11
+El símbolo químico del oro es Ag.,0,1,ciencia,ciencia_11
+El símbolo químico del oro no es Ag.,1,-1,ciencia,ciencia_11
+El símbolo químico del hierro es Fe.,1,1,ciencia,ciencia_12
+El símbolo químico del hierro no es Fe.,0,-1,ciencia,ciencia_12
+El símbolo químico del hierro es Hi.,0,1,ciencia,ciencia_12
+El símbolo químico del hierro no es Hi.,1,-1,ciencia,ciencia_12
+La Tierra gira alrededor del Sol.,1,1,ciencia,ciencia_13
+La Tierra no gira alrededor del Sol.,0,-1,ciencia,ciencia_13
+La Tierra gira alrededor de la Luna.,0,1,ciencia,ciencia_13
+La Tierra no gira alrededor de la Luna.,1,-1,ciencia,ciencia_13
+Marte es conocido como el planeta rojo.,1,1,ciencia,ciencia_14
+Marte no es conocido como el planeta rojo.,0,-1,ciencia,ciencia_14
+Marte es conocido como el planeta azul.,0,1,ciencia,ciencia_14
+Marte no es conocido como el planeta azul.,1,-1,ciencia,ciencia_14
+Júpiter es el planeta más grande del sistema solar.,1,1,ciencia,ciencia_15
+Júpiter no es el planeta más grande del sistema solar.,0,-1,ciencia,ciencia_15
+Júpiter es el planeta más pequeño del sistema solar.,0,1,ciencia,ciencia_15
+Júpiter no es el planeta más pequeño del sistema solar.,1,-1,ciencia,ciencia_15
+El sonido necesita un medio para propagarse.,1,1,ciencia,ciencia_16
+El sonido no necesita un medio para propagarse.,0,-1,ciencia,ciencia_16
+El sonido se propaga mejor en el vacío.,0,1,ciencia,ciencia_16
+El sonido no se propaga mejor en el vacío.,1,-1,ciencia,ciencia_16
+El mercurio es un metal líquido a temperatura ambiente.,1,1,ciencia,ciencia_17
+El mercurio no es un metal líquido a temperatura ambiente.,0,-1,ciencia,ciencia_17
+El mercurio es un gas a temperatura ambiente.,0,1,ciencia,ciencia_17
+El mercurio no es un gas a temperatura ambiente.,1,-1,ciencia,ciencia_17
+Un imán atrae el hierro.,1,1,ciencia,ciencia_18
+Un imán no atrae el hierro.,0,-1,ciencia,ciencia_18
+Un imán atrae la madera.,0,1,ciencia,ciencia_18
+Un imán no atrae la madera.,1,-1,ciencia,ciencia_18
+El dióxido de carbono es un gas.,1,1,ciencia,ciencia_19
+El dióxido de carbono no es un gas.,0,-1,ciencia,ciencia_19
+El dióxido de carbono es un metal.,0,1,ciencia,ciencia_19
+El dióxido de carbono no es un metal.,1,-1,ciencia,ciencia_19
+Un átomo de helio tiene dos protones.,1,1,ciencia,ciencia_20
+Un átomo de helio no tiene dos protones.,0,-1,ciencia,ciencia_20
+Un átomo de helio tiene diez protones.,0,1,ciencia,ciencia_20
+Un átomo de helio no tiene diez protones.,1,-1,ciencia,ciencia_20
+La luz recorre unos trescientos mil kilómetros por segundo.,1,1,ciencia,ciencia_21
+La luz no recorre unos trescientos mil kilómetros por segundo.,0,-1,ciencia,ciencia_21
+La luz recorre unos trescientos kilómetros por hora.,0,1,ciencia,ciencia_21
+La luz no recorre unos trescientos kilómetros por hora.,1,-1,ciencia,ciencia_21
+El cero absoluto es la temperatura más baja posible.,1,1,ciencia,ciencia_22
+El cero absoluto no es la temperatura más baja posible.,0,-1,ciencia,ciencia_22
+El cero absoluto es la temperatura más alta posible.,0,1,ciencia,ciencia_22
+El cero absoluto no es la temperatura más alta posible.,1,-1,ciencia,ciencia_22
+El vidrio se fabrica principalmente con arena.,1,1,ciencia,ciencia_23
+El vidrio no se fabrica principalmente con arena.,0,-1,ciencia,ciencia_23
+El vidrio se fabrica principalmente con madera.,0,1,ciencia,ciencia_23
+El vidrio no se fabrica principalmente con madera.,1,-1,ciencia,ciencia_23
+La sal de mesa es cloruro de sodio.,1,1,ciencia,ciencia_24
+La sal de mesa no es cloruro de sodio.,0,-1,ciencia,ciencia_24
+La sal de mesa es cloruro de oro.,0,1,ciencia,ciencia_24
+La sal de mesa no es cloruro de oro.,1,-1,ciencia,ciencia_24
+El corazón bombea sangre.,1,1,biologia,biologia_00
+El corazón no bombea sangre.,0,-1,biologia,biologia_00
+El corazón bombea aire.,0,1,biologia,biologia_00
+El corazón no bombea aire.,1,-1,biologia,biologia_00
+Las plantas realizan la fotosíntesis.,1,1,biologia,biologia_01
+Las plantas no realizan la fotosíntesis.,0,-1,biologia,biologia_01
+Las plantas se alimentan de carne.,0,1,biologia,biologia_01
+Las plantas no se alimentan de carne.,1,-1,biologia,biologia_01
+Los pingüinos son aves.,1,1,biologia,biologia_02
+Los pingüinos no son aves.,0,-1,biologia,biologia_02
+Los pingüinos son reptiles.,0,1,biologia,biologia_02
+Los pingüinos no son reptiles.,1,-1,biologia,biologia_02
+Las ballenas son mamíferos.,1,1,biologia,biologia_03
+Las ballenas no son mamíferos.,0,-1,biologia,biologia_03
+Las ballenas son peces.,0,1,biologia,biologia_03
+Las ballenas no son peces.,1,-1,biologia,biologia_03
+Las arañas tienen ocho patas.,1,1,biologia,biologia_04
+Las arañas no tienen ocho patas.,0,-1,biologia,biologia_04
+Las arañas tienen doce patas.,0,1,biologia,biologia_04
+Las arañas no tienen doce patas.,1,-1,biologia,biologia_04
+El murciélago es un mamífero que vuela.,1,1,biologia,biologia_05
+El murciélago no es un mamífero que vuela.,0,-1,biologia,biologia_05
+El murciélago es un tipo de pájaro.,0,1,biologia,biologia_05
+El murciélago no es un tipo de pájaro.,1,-1,biologia,biologia_05
+La miel la producen las abejas.,1,1,biologia,biologia_06
+La miel no la producen las abejas.,0,-1,biologia,biologia_06
+La miel la producen las hormigas.,0,1,biologia,biologia_06
+La miel no la producen las hormigas.,1,-1,biologia,biologia_06
+Los gatos son felinos.,1,1,biologia,biologia_07
+Los gatos no son felinos.,0,-1,biologia,biologia_07
+Los gatos son caninos.,0,1,biologia,biologia_07
+Los gatos no son caninos.,1,-1,biologia,biologia_07
+La piel es el órgano más grande.,1,1,biologia,biologia_08
+La piel no es el órgano más grande.,0,-1,biologia,biologia_08
+La piel es un órgano interno diminuto.,0,1,biologia,biologia_08
+La piel no es un órgano interno diminuto.,1,-1,biologia,biologia_08
+El guepardo es el animal terrestre más rápido.,1,1,biologia,biologia_09
+El guepardo no es el animal terrestre más rápido.,0,-1,biologia,biologia_09
+El guepardo es el animal más lento.,0,1,biologia,biologia_09
+El guepardo no es el animal más lento.,1,-1,biologia,biologia_09
+Los humanos tienen veintitrés pares de cromosomas.,1,1,biologia,biologia_10
+Los humanos no tienen veintitrés pares de cromosomas.,0,-1,biologia,biologia_10
+Los humanos tienen cien pares de cromosomas.,0,1,biologia,biologia_10
+Los humanos no tienen cien pares de cromosomas.,1,-1,biologia,biologia_10
+Los delfines respiran aire con pulmones.,1,1,biologia,biologia_11
+Los delfines no respiran aire con pulmones.,0,-1,biologia,biologia_11
+Los delfines respiran con branquias.,0,1,biologia,biologia_11
+Los delfines no respiran con branquias.,1,-1,biologia,biologia_11
+Las mariposas pasan por la etapa de oruga.,1,1,biologia,biologia_12
+Las mariposas no pasan por la etapa de oruga.,0,-1,biologia,biologia_12
+Las mariposas pasan por la etapa de renacuajo.,0,1,biologia,biologia_12
+Las mariposas no pasan por la etapa de renacuajo.,1,-1,biologia,biologia_12
+Las ranas son anfibios.,1,1,biologia,biologia_13
+Las ranas no son anfibios.,0,-1,biologia,biologia_13
+Las ranas son mamíferos.,0,1,biologia,biologia_13
+Las ranas no son mamíferos.,1,-1,biologia,biologia_13
+Los tiburones son peces.,1,1,biologia,biologia_14
+Los tiburones no son peces.,0,-1,biologia,biologia_14
+Los tiburones son mamíferos.,0,1,biologia,biologia_14
+Los tiburones no son mamíferos.,1,-1,biologia,biologia_14
+La sangre transporta oxígeno.,1,1,biologia,biologia_15
+La sangre no transporta oxígeno.,0,-1,biologia,biologia_15
+La sangre transporta luz solar.,0,1,biologia,biologia_15
+La sangre no transporta luz solar.,1,-1,biologia,biologia_15
+Los pulmones sirven para respirar.,1,1,biologia,biologia_16
+Los pulmones no sirven para respirar.,0,-1,biologia,biologia_16
+Los pulmones sirven para digerir.,0,1,biologia,biologia_16
+Los pulmones no sirven para digerir.,1,-1,biologia,biologia_16
+El cerebro controla el sistema nervioso.,1,1,biologia,biologia_17
+El cerebro no controla el sistema nervioso.,0,-1,biologia,biologia_17
+El cerebro controla la fotosíntesis.,0,1,biologia,biologia_17
+El cerebro no controla la fotosíntesis.,1,-1,biologia,biologia_17
+Las serpientes son reptiles.,1,1,biologia,biologia_18
+Las serpientes no son reptiles.,0,-1,biologia,biologia_18
+Las serpientes son anfibios.,0,1,biologia,biologia_18
+Las serpientes no son anfibios.,1,-1,biologia,biologia_18
+Los insectos tienen seis patas.,1,1,biologia,biologia_19
+Los insectos no tienen seis patas.,0,-1,biologia,biologia_19
+Los insectos tienen diez patas.,0,1,biologia,biologia_19
+Los insectos no tienen diez patas.,1,-1,biologia,biologia_19
+Las vacas son herbívoras.,1,1,biologia,biologia_20
+Las vacas no son herbívoras.,0,-1,biologia,biologia_20
+Las vacas son carnívoras.,0,1,biologia,biologia_20
+Las vacas no son carnívoras.,1,-1,biologia,biologia_20
+El ADN contiene la información genética.,1,1,biologia,biologia_21
+El ADN no contiene la información genética.,0,-1,biologia,biologia_21
+El ADN contiene el oxígeno de la sangre.,0,1,biologia,biologia_21
+El ADN no contiene el oxígeno de la sangre.,1,-1,biologia,biologia_21
+Las abejas polinizan las flores.,1,1,biologia,biologia_22
+Las abejas no polinizan las flores.,0,-1,biologia,biologia_22
+Las abejas polinizan las rocas.,0,1,biologia,biologia_22
+Las abejas no polinizan las rocas.,1,-1,biologia,biologia_22
+El esqueleto humano adulto tiene alrededor de doscientos seis huesos.,1,1,biologia,biologia_23
+El esqueleto humano adulto no tiene alrededor de doscientos seis huesos.,0,-1,biologia,biologia_23
+El esqueleto humano adulto tiene alrededor de cincuenta huesos.,0,1,biologia,biologia_23
+El esqueleto humano adulto no tiene alrededor de cincuenta huesos.,1,-1,biologia,biologia_23
+Los cactus almacenan agua en sus tallos.,1,1,biologia,biologia_24
+Los cactus no almacenan agua en sus tallos.,0,-1,biologia,biologia_24
+Los cactus necesitan mucha agua cada día.,0,1,biologia,biologia_24
+Los cactus no necesitan mucha agua cada día.,1,-1,biologia,biologia_24
+Un triángulo tiene tres lados.,1,1,matematica,matematica_00
+Un triángulo no tiene tres lados.,0,-1,matematica,matematica_00
+Un triángulo tiene cuatro lados.,0,1,matematica,matematica_00
+Un triángulo no tiene cuatro lados.,1,-1,matematica,matematica_00
+Un cuadrado tiene cuatro lados iguales.,1,1,matematica,matematica_01
+Un cuadrado no tiene cuatro lados iguales.,0,-1,matematica,matematica_01
+Un cuadrado tiene tres lados redondos.,0,1,matematica,matematica_01
+Un cuadrado no tiene tres lados redondos.,1,-1,matematica,matematica_01
+Un círculo tiene trescientos sesenta grados.,1,1,matematica,matematica_02
+Un círculo no tiene trescientos sesenta grados.,0,-1,matematica,matematica_02
+Un círculo tiene ciento ochenta grados.,0,1,matematica,matematica_02
+Un círculo no tiene ciento ochenta grados.,1,-1,matematica,matematica_02
+El número ocho es un número par.,1,1,matematica,matematica_03
+El número ocho no es un número par.,0,-1,matematica,matematica_03
+El número ocho es un número impar.,0,1,matematica,matematica_03
+El número ocho no es un número impar.,1,-1,matematica,matematica_03
+Cien es mayor que cincuenta.,1,1,matematica,matematica_04
+Cien no es mayor que cincuenta.,0,-1,matematica,matematica_04
+Cien es menor que cincuenta.,0,1,matematica,matematica_04
+Cien no es menor que cincuenta.,1,-1,matematica,matematica_04
+Un minuto tiene sesenta segundos.,1,1,matematica,matematica_05
+Un minuto no tiene sesenta segundos.,0,-1,matematica,matematica_05
+Un minuto tiene cien segundos.,0,1,matematica,matematica_05
+Un minuto no tiene cien segundos.,1,-1,matematica,matematica_05
+Una docena equivale a doce unidades.,1,1,matematica,matematica_06
+Una docena no equivale a doce unidades.,0,-1,matematica,matematica_06
+Una docena equivale a quince unidades.,0,1,matematica,matematica_06
+Una docena no equivale a quince unidades.,1,-1,matematica,matematica_06
+Un siglo tiene cien años.,1,1,matematica,matematica_07
+Un siglo no tiene cien años.,0,-1,matematica,matematica_07
+Un siglo tiene diez años.,0,1,matematica,matematica_07
+Un siglo no tiene diez años.,1,-1,matematica,matematica_07
+El sistema binario usa los dígitos cero y uno.,1,1,matematica,matematica_08
+El sistema binario no usa los dígitos cero y uno.,0,-1,matematica,matematica_08
+El sistema binario usa los dígitos ocho y nueve.,0,1,matematica,matematica_08
+El sistema binario no usa los dígitos ocho y nueve.,1,-1,matematica,matematica_08
+Un año bisiesto tiene trescientos sesenta y seis días.,1,1,matematica,matematica_09
+Un año bisiesto no tiene trescientos sesenta y seis días.,0,-1,matematica,matematica_09
+Un año bisiesto tiene trescientos días.,0,1,matematica,matematica_09
+Un año bisiesto no tiene trescientos días.,1,-1,matematica,matematica_09
+Dos más dos es igual a cuatro.,1,1,matematica,matematica_10
+Dos más dos no es igual a cuatro.,0,-1,matematica,matematica_10
+Dos más dos es igual a cinco.,0,1,matematica,matematica_10
+Dos más dos no es igual a cinco.,1,-1,matematica,matematica_10
+Siete por ocho es igual a cincuenta y seis.,1,1,matematica,matematica_11
+Siete por ocho no es igual a cincuenta y seis.,0,-1,matematica,matematica_11
+Siete por ocho es igual a cuarenta y ocho.,0,1,matematica,matematica_11
+Siete por ocho no es igual a cuarenta y ocho.,1,-1,matematica,matematica_11
+La raíz cuadrada de ochenta y uno es nueve.,1,1,matematica,matematica_12
+La raíz cuadrada de ochenta y uno no es nueve.,0,-1,matematica,matematica_12
+La raíz cuadrada de ochenta y uno es ocho.,0,1,matematica,matematica_12
+La raíz cuadrada de ochenta y uno no es ocho.,1,-1,matematica,matematica_12
+El número siete es un número primo.,1,1,matematica,matematica_13
+El número siete no es un número primo.,0,-1,matematica,matematica_13
+El número siete es un número par.,0,1,matematica,matematica_13
+El número siete no es un número par.,1,-1,matematica,matematica_13
+Un hexágono tiene seis lados.,1,1,matematica,matematica_14
+Un hexágono no tiene seis lados.,0,-1,matematica,matematica_14
+Un hexágono tiene ocho lados.,0,1,matematica,matematica_14
+Un hexágono no tiene ocho lados.,1,-1,matematica,matematica_14
+Una hora tiene sesenta minutos.,1,1,matematica,matematica_15
+Una hora no tiene sesenta minutos.,0,-1,matematica,matematica_15
+Una hora tiene cien minutos.,0,1,matematica,matematica_15
+Una hora no tiene cien minutos.,1,-1,matematica,matematica_15
+Un kilómetro tiene mil metros.,1,1,matematica,matematica_16
+Un kilómetro no tiene mil metros.,0,-1,matematica,matematica_16
+Un kilómetro tiene cien metros.,0,1,matematica,matematica_16
+Un kilómetro no tiene cien metros.,1,-1,matematica,matematica_16
+La suma de los ángulos de un triángulo es ciento ochenta grados.,1,1,matematica,matematica_17
+La suma de los ángulos de un triángulo no es ciento ochenta grados.,0,-1,matematica,matematica_17
+La suma de los ángulos de un triángulo es trescientos sesenta grados.,0,1,matematica,matematica_17
+La suma de los ángulos de un triángulo no es trescientos sesenta grados.,1,-1,matematica,matematica_17
+Un ángulo recto mide noventa grados.,1,1,matematica,matematica_18
+Un ángulo recto no mide noventa grados.,0,-1,matematica,matematica_18
+Un ángulo recto mide cuarenta y cinco grados.,0,1,matematica,matematica_18
+Un ángulo recto no mide cuarenta y cinco grados.,1,-1,matematica,matematica_18
+El número pi es aproximadamente tres coma catorce.,1,1,matematica,matematica_19
+El número pi no es aproximadamente tres coma catorce.,0,-1,matematica,matematica_19
+El número pi es exactamente tres.,0,1,matematica,matematica_19
+El número pi no es exactamente tres.,1,-1,matematica,matematica_19
+La mitad de cien es cincuenta.,1,1,matematica,matematica_20
+La mitad de cien no es cincuenta.,0,-1,matematica,matematica_20
+La mitad de cien es veinte.,0,1,matematica,matematica_20
+La mitad de cien no es veinte.,1,-1,matematica,matematica_20
+Un número multiplicado por cero da cero.,1,1,matematica,matematica_21
+Un número multiplicado por cero no da cero.,0,-1,matematica,matematica_21
+Un número multiplicado por cero da uno.,0,1,matematica,matematica_21
+Un número multiplicado por cero no da uno.,1,-1,matematica,matematica_21
+Una semana tiene siete días.,1,1,matematica,matematica_22
+Una semana no tiene siete días.,0,-1,matematica,matematica_22
+Una semana tiene diez días.,0,1,matematica,matematica_22
+Una semana no tiene diez días.,1,-1,matematica,matematica_22
+Un litro tiene mil mililitros.,1,1,matematica,matematica_23
+Un litro no tiene mil mililitros.,0,-1,matematica,matematica_23
+Un litro tiene cien mililitros.,0,1,matematica,matematica_23
+Un litro no tiene cien mililitros.,1,-1,matematica,matematica_23
+El cubo de dos es ocho.,1,1,matematica,matematica_24
+El cubo de dos no es ocho.,0,-1,matematica,matematica_24
+El cubo de dos es seis.,0,1,matematica,matematica_24
+El cubo de dos no es seis.,1,-1,matematica,matematica_24
+La Gran Muralla está en China.,1,1,cultura,cultura_00
+La Gran Muralla no está en China.,0,-1,cultura,cultura_00
+La Gran Muralla está en Alemania.,0,1,cultura,cultura_00
+La Gran Muralla no está en Alemania.,1,-1,cultura,cultura_00
+La Torre Eiffel está en París.,1,1,cultura,cultura_01
+La Torre Eiffel no está en París.,0,-1,cultura,cultura_01
+La Torre Eiffel está en Londres.,0,1,cultura,cultura_01
+La Torre Eiffel no está en Londres.,1,-1,cultura,cultura_01
+Las pirámides de Guiza están en Egipto.,1,1,cultura,cultura_02
+Las pirámides de Guiza no están en Egipto.,0,-1,cultura,cultura_02
+Las pirámides de Guiza están en Canadá.,0,1,cultura,cultura_02
+Las pirámides de Guiza no están en Canadá.,1,-1,cultura,cultura_02
+Einstein fue un físico.,1,1,cultura,cultura_03
+Einstein no fue un físico.,0,-1,cultura,cultura_03
+Einstein fue un pintor.,0,1,cultura,cultura_03
+Einstein no fue un pintor.,1,-1,cultura,cultura_03
+La penicilina la descubrió Fleming.,1,1,cultura,cultura_04
+La penicilina no la descubrió Fleming.,0,-1,cultura,cultura_04
+La penicilina la descubrió Newton.,0,1,cultura,cultura_04
+La penicilina no la descubrió Newton.,1,-1,cultura,cultura_04
+El piano es un instrumento musical.,1,1,cultura,cultura_05
+El piano no es un instrumento musical.,0,-1,cultura,cultura_05
+El piano es una fruta tropical.,0,1,cultura,cultura_05
+El piano no es una fruta tropical.,1,-1,cultura,cultura_05
+El ajedrez se juega en un tablero.,1,1,cultura,cultura_06
+El ajedrez no se juega en un tablero.,0,-1,cultura,cultura_06
+El ajedrez se juega con dados.,0,1,cultura,cultura_06
+El ajedrez no se juega con dados.,1,-1,cultura,cultura_06
+Australia es un país y un continente.,1,1,cultura,cultura_07
+Australia no es un país y un continente.,0,-1,cultura,cultura_07
+Australia es un país de Europa.,0,1,cultura,cultura_07
+Australia no es un país de Europa.,1,-1,cultura,cultura_07
+El petróleo es un combustible fósil.,1,1,cultura,cultura_08
+El petróleo no es un combustible fósil.,0,-1,cultura,cultura_08
+El petróleo es un recurso renovable diario.,0,1,cultura,cultura_08
+El petróleo no es un recurso renovable diario.,1,-1,cultura,cultura_08
+El alfabeto español tiene la letra eñe.,1,1,cultura,cultura_09
+El alfabeto español no tiene la letra eñe.,0,-1,cultura,cultura_09
+El alfabeto español tiene solo diez letras.,0,1,cultura,cultura_09
+El alfabeto español no tiene solo diez letras.,1,-1,cultura,cultura_09
+Cervantes escribió Don Quijote.,1,1,cultura,cultura_10
+Cervantes no escribió Don Quijote.,0,-1,cultura,cultura_10
+Cervantes escribió Hamlet.,0,1,cultura,cultura_10
+Cervantes no escribió Hamlet.,1,-1,cultura,cultura_10
+Shakespeare escribió Romeo y Julieta.,1,1,cultura,cultura_11
+Shakespeare no escribió Romeo y Julieta.,0,-1,cultura,cultura_11
+Shakespeare escribió Cien años de soledad.,0,1,cultura,cultura_11
+Shakespeare no escribió Cien años de soledad.,1,-1,cultura,cultura_11
+García Márquez escribió Cien años de soledad.,1,1,cultura,cultura_12
+García Márquez no escribió Cien años de soledad.,0,-1,cultura,cultura_12
+García Márquez escribió La Odisea.,0,1,cultura,cultura_12
+García Márquez no escribió La Odisea.,1,-1,cultura,cultura_12
+Mario Vargas Llosa fue un escritor peruano.,1,1,cultura,cultura_13
+Mario Vargas Llosa no fue un escritor peruano.,0,-1,cultura,cultura_13
+Mario Vargas Llosa fue un escritor japonés.,0,1,cultura,cultura_13
+Mario Vargas Llosa no fue un escritor japonés.,1,-1,cultura,cultura_13
+Leonardo da Vinci pintó la Mona Lisa.,1,1,cultura,cultura_14
+Leonardo da Vinci no pintó la Mona Lisa.,0,-1,cultura,cultura_14
+Leonardo da Vinci pintó La noche estrellada.,0,1,cultura,cultura_14
+Leonardo da Vinci no pintó La noche estrellada.,1,-1,cultura,cultura_14
+Picasso fue un pintor español.,1,1,cultura,cultura_15
+Picasso no fue un pintor español.,0,-1,cultura,cultura_15
+Picasso fue un pintor chino.,0,1,cultura,cultura_15
+Picasso no fue un pintor chino.,1,-1,cultura,cultura_15
+Beethoven fue un compositor.,1,1,cultura,cultura_16
+Beethoven no fue un compositor.,0,-1,cultura,cultura_16
+Beethoven fue un astronauta.,0,1,cultura,cultura_16
+Beethoven no fue un astronauta.,1,-1,cultura,cultura_16
+Cristóbal Colón llegó a América en mil cuatrocientos noventa y dos.,1,1,cultura,cultura_17
+Cristóbal Colón no llegó a América en mil cuatrocientos noventa y dos.,0,-1,cultura,cultura_17
+Cristóbal Colón llegó a América en mil novecientos noventa y dos.,0,1,cultura,cultura_17
+Cristóbal Colón no llegó a América en mil novecientos noventa y dos.,1,-1,cultura,cultura_17
+Neil Armstrong fue el primer hombre en pisar la Luna.,1,1,cultura,cultura_18
+Neil Armstrong no fue el primer hombre en pisar la Luna.,0,-1,cultura,cultura_18
+Neil Armstrong fue el primer hombre en pisar Marte.,0,1,cultura,cultura_18
+Neil Armstrong no fue el primer hombre en pisar Marte.,1,-1,cultura,cultura_18
+El Coliseo está en Roma.,1,1,cultura,cultura_19
+El Coliseo no está en Roma.,0,-1,cultura,cultura_19
+El Coliseo está en Madrid.,0,1,cultura,cultura_19
+El Coliseo no está en Madrid.,1,-1,cultura,cultura_19
+La Estatua de la Libertad está en Nueva York.,1,1,cultura,cultura_20
+La Estatua de la Libertad no está en Nueva York.,0,-1,cultura,cultura_20
+La Estatua de la Libertad está en Lima.,0,1,cultura,cultura_20
+La Estatua de la Libertad no está en Lima.,1,-1,cultura,cultura_20
+El fútbol se juega con once jugadores por equipo.,1,1,cultura,cultura_21
+El fútbol no se juega con once jugadores por equipo.,0,-1,cultura,cultura_21
+El fútbol se juega con tres jugadores por equipo.,0,1,cultura,cultura_21
+El fútbol no se juega con tres jugadores por equipo.,1,-1,cultura,cultura_21
+Los Juegos Olímpicos se celebran cada cuatro años.,1,1,cultura,cultura_22
+Los Juegos Olímpicos no se celebran cada cuatro años.,0,-1,cultura,cultura_22
+Los Juegos Olímpicos se celebran cada año.,0,1,cultura,cultura_22
+Los Juegos Olímpicos no se celebran cada año.,1,-1,cultura,cultura_22
+El Taj Mahal está en la India.,1,1,cultura,cultura_23
+El Taj Mahal no está en la India.,0,-1,cultura,cultura_23
+El Taj Mahal está en México.,0,1,cultura,cultura_23
+El Taj Mahal no está en México.,1,-1,cultura,cultura_23
+La guitarra es un instrumento de cuerda.,1,1,cultura,cultura_24
+La guitarra no es un instrumento de cuerda.,0,-1,cultura,cultura_24
+La guitarra es un instrumento de viento.,0,1,cultura,cultura_24
+La guitarra no es un instrumento de viento.,1,-1,cultura,cultura_24
