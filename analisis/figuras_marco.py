@@ -115,41 +115,24 @@ def figura_vectorizaciones():
     dgm = np.array([[b, d] for b, d, _ in rasgos.values()])
     tope, corte = 2.0, 0.8
     grilla = np.linspace(0, tope, 400)
-    figura, ejes = plt.subplots(2, 3, figsize=(10.5, 6.6), layout="constrained")
-    eje = ejes[0, 0]
+    figura, ejes = plt.subplots(1, 3, figsize=(10.5, 3.5), layout="constrained")
+    eje = ejes[0]
     for fila, (nombre, (b, d, color)) in enumerate(rasgos.items()):
-        eje.plot([b, d], [fila, fila], color=color, lw=4)
-        eje.text(b - 0.05, fila, nombre, ha="right", va="center", fontsize=9, color=color)
-    eje.axvline(corte, color="black", ls=":", lw=1.2)
-    eje.text(corte + 0.04, 2.45, f"en $\\varepsilon$ = {corte} cruza\nA y B: 2 rasgos vivos", fontsize=8)
-    eje.set_ylim(-0.6, 3.1)
-    eje.set_xlim(0, tope)
-    eje.set_yticks([])
-    eje.set_xlabel("radio $\\varepsilon$")
-    eje.set_title("(a) código de barras con tres rasgos", fontsize=9.5)
-    eje = ejes[0, 1]
+        altura = 3.5 + 0.35 * fila
+        eje.plot([b, d], [altura, altura], color=color, lw=3.5)
+        eje.text(b - 0.05, altura, nombre, ha="right", va="center", fontsize=9, color=color)
     eje.step(grilla, topologia.curva_betti(dgm, grilla), where="post", color="black", lw=2)
+    eje.axvline(corte, color="black", ls=":", lw=1.2)
     eje.scatter([corte], [2], color="black", zorder=3)
-    eje.annotate("2 rasgos vivos", (corte, 2), xytext=(corte + 0.25, 2.5), fontsize=8,
+    eje.annotate("cruza A y B:\nvale 2", (corte, 2), xytext=(corte + 0.3, 2.35), fontsize=8,
                  arrowprops={"arrowstyle": "->"})
-    eje.set_ylim(0, 3.1)
+    eje.set_ylim(0, 4.5)
     eje.set_xlim(0, tope)
+    eje.set_yticks([0, 1, 2, 3])
     eje.set_xlabel("radio $\\varepsilon$")
     eje.set_ylabel("rasgos vivos")
-    eje.set_title("(b) curva de Betti: cuenta las barras\nque cruza cada radio", fontsize=9.5)
-    eje = ejes[0, 2]
-    eje.plot([0, tope], [0, tope], color=GRIS, lw=1)
-    for nombre, (b, d, color) in rasgos.items():
-        eje.scatter([b], [d], color=color, s=40, zorder=3)
-        eje.plot([b, b], [b, d], color=color, ls="--", lw=1)
-        eje.text(b + 0.05, d + 0.05, nombre, fontsize=9, color=color)
-    eje.text(0.95, 0.55, "línea punteada = vida", fontsize=8, color=GRIS)
-    eje.set_xlim(0, tope)
-    eje.set_ylim(0, tope)
-    eje.set_xlabel("nacimiento b")
-    eje.set_ylabel("muerte d")
-    eje.set_title("(c) diagrama de persistencia", fontsize=9.5)
-    eje = ejes[1, 0]
+    eje.set_title("(a) curva de Betti: barras vivas\nen cada radio", fontsize=9.5)
+    eje = ejes[1]
     for nombre, (b, d, color) in rasgos.items():
         carpa = np.maximum(0, np.minimum(grilla - b, d - grilla))
         eje.fill_between(grilla, carpa, color=color, alpha=0.15)
@@ -162,29 +145,24 @@ def figura_vectorizaciones():
     eje.set_ylim(0, 1.1)
     eje.set_xlabel("radio $\\varepsilon$")
     eje.legend(fontsize=7.5, loc="upper right")
-    eje.set_title("(d) carpas de b a d y paisajes", fontsize=9.5)
+    eje.set_title("(b) paisajes: una carpa\nde b a d por rasgo", fontsize=9.5)
     sigma = 0.12
     nacimientos, vidas = np.linspace(0, 1.5, 300), np.linspace(0, 1.5, 300)
     xx, yy = np.meshgrid(nacimientos, vidas)
     densidad = sum((d - b) / 1.4 * np.exp(-((xx - b) ** 2 + (yy - (d - b)) ** 2) / (2 * sigma ** 2))
                    for b, d, _ in rasgos.values())
-    eje = ejes[1, 1]
-    eje.imshow(densidad, origin="lower", cmap="Reds", extent=[0, 1.5, 0, 1.5], aspect="auto")
-    for nombre, (b, d, color) in rasgos.items():
-        eje.scatter([b], [d - b], color=color, s=30, edgecolors="black", zorder=3)
-        eje.text(b + 0.07, d - b + 0.07, nombre, fontsize=9, color="black")
-    eje.set_xlabel("nacimiento b")
-    eje.set_ylabel("vida d $-$ b")
-    eje.set_title("(e) una mancha gaussiana por punto,\nmás intensa si vive más", fontsize=9.5)
-    eje = ejes[1, 2]
+    eje = ejes[2]
     pixeles = densidad.reshape(10, 30, 10, 30).mean(axis=(1, 3))
     eje.imshow(pixeles, origin="lower", cmap="Reds", extent=[0, 1.5, 0, 1.5], aspect="auto")
     for k in np.linspace(0, 1.5, 11):
         eje.axhline(k, color="white", lw=0.6)
         eje.axvline(k, color="white", lw=0.6)
+    for nombre, (b, d, color) in rasgos.items():
+        eje.scatter([b], [d - b], color=color, s=30, edgecolors="black", zorder=3)
+        eje.text(b + 0.06, d - b, nombre, fontsize=9, color="black", va="center")
     eje.set_xlabel("nacimiento b")
     eje.set_ylabel("vida d $-$ b")
-    eje.set_title("(f) imagen de 10 $\\times$ 10 píxeles:\ncada píxel es un número", fontsize=9.5)
+    eje.set_title("(c) imagen de persistencia:\ncada píxel es un número", fontsize=9.5)
     figura.savefig(DIR_FIGS / "marco_vectorizaciones.png", dpi=170)
     plt.close(figura)
 
