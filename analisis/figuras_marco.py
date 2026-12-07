@@ -15,6 +15,8 @@ DIR_FIGS = config.DIR_TESIS / "figs"
 AZUL = "#1f77b4"
 ROJO = "#d62728"
 GRIS = "#7f7f7f"
+RASGOS = {"A": (0.2, 1.6, "#1f77b4"), "B": (0.5, 1.0, "#ff7f0e"), "C": (1.1, 1.5, "#2ca02c")}
+TOPE, CORTE = 2.0, 0.8
 
 
 def nube_de_juguete():
@@ -111,10 +113,8 @@ def figura_filtracion():
 
 
 def figura_vectorizaciones():
-    rasgos = {"A": (0.2, 1.6, "#1f77b4"), "B": (0.5, 1.0, "#ff7f0e"), "C": (1.1, 1.5, "#2ca02c")}
-    dgm = np.array([[b, d] for b, d, _ in rasgos.values()])
-    tope, corte = 2.0, 0.8
-    grilla = np.linspace(0, tope, 400)
+    rasgos, tope, corte = RASGOS, TOPE, CORTE
+    dgm, grilla = diagrama_de_juguete()
     figura, ejes = plt.subplots(1, 3, figsize=(10.5, 3.5), layout="constrained")
     eje = ejes[0]
     for fila, (nombre, (b, d, color)) in enumerate(rasgos.items()):
@@ -167,6 +167,100 @@ def figura_vectorizaciones():
     plt.close(figura)
 
 
+def diagrama_de_juguete():
+    return np.array([[b, d] for b, d, _ in RASGOS.values()]), np.linspace(0, TOPE, 400)
+
+
+def figura_betti():
+    dgm, grilla = diagrama_de_juguete()
+    figura, ejes = plt.subplots(1, 2, figsize=(8, 3.2), layout="constrained")
+    eje = ejes[0]
+    for fila, (nombre, (b, d, color)) in enumerate(RASGOS.items()):
+        eje.plot([b, d], [fila, fila], color=color, lw=4)
+        eje.text(b - 0.05, fila, nombre, ha="right", va="center", fontsize=9, color=color)
+    eje.axvline(CORTE, color="black", ls=":", lw=1.2)
+    eje.text(CORTE + 0.04, 2.5, f"en $\\varepsilon$ = {CORTE}\ncruza A y B", fontsize=8)
+    eje.set_ylim(-0.6, 3.2)
+    eje.set_xlim(0, TOPE)
+    eje.set_yticks([])
+    eje.set_xlabel("radio $\\varepsilon$")
+    eje.set_title("(a) código de barras con tres rasgos", fontsize=9.5)
+    eje = ejes[1]
+    eje.step(grilla, topologia.curva_betti(dgm, grilla), where="post", color="black", lw=2)
+    eje.axvline(CORTE, color="black", ls=":", lw=1.2)
+    eje.scatter([CORTE], [2], color="black", zorder=3)
+    eje.annotate("vale 2", (CORTE, 2), xytext=(CORTE + 0.25, 2.6), fontsize=8,
+                 arrowprops={"arrowstyle": "->"})
+    eje.set_ylim(0, 3.2)
+    eje.set_xlim(0, TOPE)
+    eje.set_yticks([0, 1, 2, 3])
+    eje.set_xlabel("radio $\\varepsilon$")
+    eje.set_ylabel("rasgos vivos")
+    eje.set_title("(b) curva de Betti: barras vivas en cada radio", fontsize=9.5)
+    figura.savefig(DIR_FIGS / "marco_betti.png", dpi=170)
+    plt.close(figura)
+
+
+def figura_paisajes():
+    dgm, grilla = diagrama_de_juguete()
+    figura, ejes = plt.subplots(1, 2, figsize=(8, 3.2), layout="constrained")
+    eje = ejes[0]
+    eje.plot([0, TOPE], [0, TOPE], color=GRIS, lw=1)
+    for nombre, (b, d, color) in RASGOS.items():
+        eje.scatter([b], [d], color=color, s=40, zorder=3)
+        eje.plot([b, b], [b, d], color=color, ls="--", lw=1)
+        eje.text(b + 0.05, d + 0.05, nombre, fontsize=9, color=color)
+    eje.text(0.95, 0.55, "línea punteada = vida", fontsize=8, color=GRIS)
+    eje.set_xlim(0, TOPE)
+    eje.set_ylim(0, TOPE)
+    eje.set_xlabel("nacimiento b")
+    eje.set_ylabel("muerte d")
+    eje.set_title("(a) diagrama de persistencia", fontsize=9.5)
+    eje = ejes[1]
+    for nombre, (b, d, color) in RASGOS.items():
+        carpa = np.maximum(0, np.minimum(grilla - b, d - grilla))
+        eje.fill_between(grilla, carpa, color=color, alpha=0.15)
+        eje.plot(grilla, carpa, color=color, lw=1, ls="--")
+        eje.text((b + d) / 2, (d - b) / 2 + 0.03, nombre, ha="center", fontsize=9, color=color)
+    paisajes = topologia.landscapes(dgm, grilla, 2).reshape(2, -1)
+    eje.plot(grilla, paisajes[0], color="black", lw=2.2, label="$\\lambda_1$: la carpa más alta")
+    eje.plot(grilla, paisajes[1], color="#9467bd", lw=2.2, label="$\\lambda_2$: la segunda más alta")
+    eje.set_xlim(0, TOPE)
+    eje.set_ylim(0, 1.1)
+    eje.set_xlabel("radio $\\varepsilon$")
+    eje.set_ylabel("altura")
+    eje.legend(fontsize=7.5, loc="upper right")
+    eje.set_title("(b) carpas de b a d y paisajes", fontsize=9.5)
+    figura.savefig(DIR_FIGS / "marco_paisajes.png", dpi=170)
+    plt.close(figura)
+
+
+def figura_imagen():
+    sigma = 0.12
+    xx, yy = np.meshgrid(np.linspace(0, 1.5, 300), np.linspace(0, 1.5, 300))
+    densidad = sum((d - b) / 1.4 * np.exp(-((xx - b) ** 2 + (yy - (d - b)) ** 2) / (2 * sigma ** 2))
+                   for b, d, _ in RASGOS.values())
+    figura, ejes = plt.subplots(1, 2, figsize=(8, 3.2), layout="constrained")
+    eje = ejes[0]
+    eje.imshow(densidad, origin="lower", cmap="Reds", extent=[0, 1.5, 0, 1.5], aspect="auto")
+    for nombre, (b, d, color) in RASGOS.items():
+        eje.scatter([b], [d - b], color=color, s=30, edgecolors="black", zorder=3)
+        eje.text(b + 0.06, d - b, nombre, fontsize=9, color="black", va="center")
+    eje.set_title("(a) una mancha gaussiana por rasgo,\nmás intensa si vive más", fontsize=9.5)
+    eje = ejes[1]
+    pixeles = densidad.reshape(10, 30, 10, 30).mean(axis=(1, 3))
+    eje.imshow(pixeles, origin="lower", cmap="Reds", extent=[0, 1.5, 0, 1.5], aspect="auto")
+    for k in np.linspace(0, 1.5, 11):
+        eje.axhline(k, color="white", lw=0.6)
+        eje.axvline(k, color="white", lw=0.6)
+    eje.set_title("(b) imagen de 10 $\\times$ 10 píxeles:\ncada píxel es un número", fontsize=9.5)
+    for eje in ejes:
+        eje.set_xlabel("nacimiento b")
+        eje.set_ylabel("vida d $-$ b")
+    figura.savefig(DIR_FIGS / "marco_imagen.png", dpi=170)
+    plt.close(figura)
+
+
 def figura_sondas():
     rng = np.random.default_rng(3)
     figura, ejes = plt.subplots(1, 2, figsize=(9.5, 4.2), layout="constrained")
@@ -214,6 +308,9 @@ def figura_sondas():
 def main():
     figura_filtracion()
     figura_vectorizaciones()
+    figura_betti()
+    figura_paisajes()
+    figura_imagen()
     figura_sondas()
     print("Figuras del marco teórico listas en ../figs")
 
